@@ -20,13 +20,14 @@ nav a:hover{color:var(--hi)}
 
 /* ---- hero ---- */
 .hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line)}
-#rain{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+#rain{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
 .scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#ffffff07 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
 .vign{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 35%,#000 92%)}
 .hero-copy{position:relative;z-index:2;max-width:860px;padding:0 6vw}
+.hero-copy:before{content:'';position:absolute;left:-5vw;top:-40px;right:-10vw;bottom:-40px;z-index:-1;background:radial-gradient(ellipse at 15% 45%,#000000e6 0%,#000000b3 45%,transparent 78%)}
 .tag{font:12px 'IBM Plex Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
 .tag .sq{width:7px;height:7px;background:var(--hi);box-shadow:0 0 10px var(--hi)}
-h1{font:700 clamp(58px,11vw,150px)/.92 'IBM Plex Mono',monospace;letter-spacing:-.04em;margin:22px 0 6px;text-shadow:0 0 40px #ffffff22}
+h1{font:700 clamp(40px,7vw,96px)/.95 'IBM Plex Mono',monospace;letter-spacing:-.03em;margin:22px 0 6px;text-shadow:0 0 22px #ffffff1f}
 .cursor{animation:blink 1s step-end infinite;color:var(--muted)}
 @keyframes blink{50%{opacity:0}}
 .realname{font:500 15px 'IBM Plex Mono',monospace;letter-spacing:1px;color:var(--muted);margin-bottom:20px}
@@ -55,7 +56,7 @@ h2{font-size:30px;letter-spacing:-.5px;margin:0 0 30px;font-weight:600}
 .focus{display:flex;gap:10px;margin-top:4px}
 .fchip{border:1px solid var(--line);padding:6px 12px;font:12px 'IBM Plex Mono',monospace;border-radius:4px;color:var(--text)}
 
-.contacts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .contact{display:flex;flex-direction:column;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:18px;overflow-wrap:anywhere}
 .contact:hover{border-color:var(--hi)}
 .contact small{color:var(--muted);font:11px 'IBM Plex Mono',monospace;letter-spacing:.5px;text-transform:uppercase}
@@ -82,11 +83,10 @@ h2{font-size:30px;letter-spacing:-.5px;margin:0 0 30px;font-weight:600}
     <div class="tag"><span class="sq"></span>AI SECURITY &middot; DIGITAL FORENSICS</div>
     <h1>j4zzer<span class="cursor">_</span></h1>
     <div class="realname">AKA <b>Jaswin R</b></div>
-    <p class="lede">AI Security Intern at CyberWarFare Labs, working in the AI security domain. AI-RTA certified. Member, Team N0VA.</p>
+    <p class="lede">AI Security Intern at CyberWarFare Labs, working in the AI security domain. AI-RTA certified. Member, Team N0VA. AI red-teamer on Gray Swan.</p>
     <div class="badges">
       <a class="badge" href="#highlights"><span class="dot"></span>AI-RTA Certified — CWL</a>
       <a class="badge" href="#highlights"><span class="dot"></span>Team N0VA</a>
-      <a class="badge" href="https://app.grayswan.ai/arena/user/6ab3d0e2516271e5bb44da2f" target="_blank" rel="noopener"><span class="dot"></span>Gray Swan Arena ↗</a>
     </div>
   </div>
   <div class="scrolldown">SCROLL ↓</div>
@@ -105,7 +105,7 @@ h2{font-size:30px;letter-spacing:-.5px;margin:0 0 30px;font-weight:600}
       <div class="hcard">
         <div class="k">Internship</div>
         <h3>CyberWarFare Labs</h3>
-        <p>AI Security Intern — AI security domain. Starts Dec 14, 2026.</p>
+        <p>AI Security Intern — AI security domain.</p>
       </div>
       <div class="hcard">
         <div class="k">Team</div>
@@ -113,10 +113,9 @@ h2{font-size:30px;letter-spacing:-.5px;margin:0 0 30px;font-weight:600}
         <p>Member — competitive AI CTF team. Winner, N0VA AI CTF.</p>
       </div>
       <div class="hcard">
-        <div class="k">Leaderboard</div>
+        <div class="k">Community</div>
         <h3>Gray Swan Arena</h3>
-        <p>Ranked #78 — AI red-teaming / adversarial AI challenges.</p>
-        <a class="go" href="https://app.grayswan.ai/arena/user/6ab3d0e2516271e5bb44da2f" target="_blank" rel="noopener">View profile ↗</a>
+        <p>AI red-teamer tackling adversarial AI and prompt-injection challenges.</p>
       </div>
     </div>
   </section>
@@ -127,8 +126,8 @@ h2{font-size:30px;letter-spacing:-.5px;margin:0 0 30px;font-weight:600}
       <h2>About</h2>
     </div>
     <div>
-      <p>I'm Jaswin R, a final-year B.E. Computer Science student at Kumaraguru College of Technology (KCT), Coimbatore. I work in AI security — testing and breaking AI systems — and digital forensics.</p>
-      <p>Currently an AI Security Intern at CyberWarFare Labs, in the AI security domain, and a member of Team N0VA. AI-RTA certified, and ranked #78 on Gray Swan Arena.</p>
+      <p>Jaswin R is a final-year B.E. Computer Science student at Kumaraguru College of Technology (KCT), Coimbatore, specializing in AI security and digital forensics. His work focuses on evaluating the robustness of AI systems — adversarial testing, prompt-injection analysis, and model red-teaming — alongside forensic investigation of digital artifacts.</p>
+      <p>He is an AI Security Intern at CyberWarFare Labs (AI security domain), AI-RTA certified, a member of Team N0VA, and an active AI red-teamer in the Gray Swan community.</p>
       <div class="focus">
         <span class="fchip">AI Security</span>
         <span class="fchip">Digital Forensics</span>
@@ -143,7 +142,6 @@ h2{font-size:30px;letter-spacing:-.5px;margin:0 0 30px;font-weight:600}
       <a class="contact" href="mailto:jaswinr2005@gmail.com"><small>Email</small><strong>jaswinr2005@gmail.com</strong></a>
       <a class="contact" href="https://github.com/ja5win" target="_blank" rel="noopener"><small>GitHub</small><strong>ja5win</strong></a>
       <a class="contact" href="https://linkedin.com/in/jaswin-r-634582370" target="_blank" rel="noopener"><small>LinkedIn</small><strong>jaswin-r</strong></a>
-      <a class="contact" href="https://app.grayswan.ai/arena/user/6ab3d0e2516271e5bb44da2f" target="_blank" rel="noopener"><small>Gray Swan Arena</small><strong>#78</strong></a>
     </div>
   </section>
 
@@ -159,7 +157,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
   const ctx = c.getContext('2d');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let w,h,cols,drops,fontSize=15;
-  const chars = '01アイウエオ0x7F#$&j4zz3r'.split('');
+  const chars = '01アイウエオカキクケコ#$&'.split('');
   function size(){
     w = c.width = c.offsetWidth * devicePixelRatio;
     h = c.height = c.offsetHeight * devicePixelRatio;
