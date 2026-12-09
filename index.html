@@ -167,21 +167,27 @@ document.getElementById('year').textContent = new Date().getFullYear();
   }
   window.addEventListener('resize', size);
   size();
-  function frame(){
-    ctx.fillStyle = 'rgba(0,0,0,0.08)';
-    ctx.fillRect(0,0,c.offsetWidth,c.offsetHeight);
-    ctx.font = fontSize + 'px monospace';
-    for(let i=0;i<cols;i++){
-      const ch = chars[Math.floor(Math.random()*chars.length)];
-      const shade = Math.random();
-      ctx.fillStyle = shade>0.9 ? '#ffffff' : `rgba(255,255,255,${0.15+shade*0.35})`;
-      ctx.fillText(ch, i*fontSize, drops[i]*fontSize);
-      if(drops[i]*fontSize > c.offsetHeight && Math.random() > 0.975) drops[i]=0;
-      drops[i]++;
+  let last = 0;
+  function frame(ts){
+    if(!last) last = ts;
+    if(ts - last >= 110){
+      last = ts;
+      ctx.fillStyle = 'rgba(0,0,0,0.08)';
+      ctx.fillRect(0,0,c.offsetWidth,c.offsetHeight);
+      ctx.font = fontSize + 'px monospace';
+      for(let i=0;i<cols;i++){
+        const ch = chars[Math.floor(Math.random()*chars.length)];
+        const shade = Math.random();
+        ctx.fillStyle = shade>0.9 ? '#ffffff' : `rgba(255,255,255,${0.15+shade*0.35})`;
+        ctx.fillText(ch, i*fontSize, drops[i]*fontSize);
+        if(drops[i]*fontSize > c.offsetHeight && Math.random() > 0.975) drops[i]=0;
+        drops[i]++;
+      }
     }
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
 })();
+
 </script>
 </body></html>
