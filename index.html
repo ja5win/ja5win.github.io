@@ -155,7 +155,6 @@ document.getElementById('year').textContent = new Date().getFullYear();
 (function(){
   const c = document.getElementById('rain');
   const ctx = c.getContext('2d');
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let w,h,cols,drops,fontSize=15;
   const chars = '01アイウエオカキクケコ#$&'.split('');
   function size(){
@@ -180,18 +179,9 @@ document.getElementById('year').textContent = new Date().getFullYear();
       if(drops[i]*fontSize > c.offsetHeight && Math.random() > 0.975) drops[i]=0;
       drops[i]++;
     }
-    if(!reduce) requestAnimationFrame(frame);
+    requestAnimationFrame(frame);
   }
-  if(reduce){
-    ctx.font = fontSize + 'px monospace';
-    for(let i=0;i<cols;i++){
-      const ch = chars[Math.floor(Math.random()*chars.length)];
-      const shade = Math.random();
-      ctx.fillStyle = shade>0.9 ? '#ffffff' : `rgba(255,255,255,${0.15+shade*0.35})`;
-      ctx.fillText(ch, i*fontSize, Math.random()*c.offsetHeight);
-    }
-  }
-  else requestAnimationFrame(frame);
+  requestAnimationFrame(frame);
 })();
 </script>
 </body></html>
