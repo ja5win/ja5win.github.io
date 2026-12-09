@@ -182,7 +182,15 @@ document.getElementById('year').textContent = new Date().getFullYear();
     }
     if(!reduce) requestAnimationFrame(frame);
   }
-  if(reduce){ ctx.fillStyle='#000'; ctx.fillRect(0,0,c.offsetWidth,c.offsetHeight); }
+  if(reduce){
+    ctx.font = fontSize + 'px monospace';
+    for(let i=0;i<cols;i++){
+      const ch = chars[Math.floor(Math.random()*chars.length)];
+      const shade = Math.random();
+      ctx.fillStyle = shade>0.9 ? '#ffffff' : `rgba(255,255,255,${0.15+shade*0.35})`;
+      ctx.fillText(ch, i*fontSize, Math.random()*c.offsetHeight);
+    }
+  }
   else requestAnimationFrame(frame);
 })();
 </script>
