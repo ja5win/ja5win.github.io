@@ -164,7 +164,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
     ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
     cols = Math.floor(c.offsetWidth / fontSize);
     rows = Math.floor(c.offsetHeight / fontSize);
-    cells = Array.from({length:cols*rows}, () => ({ch:chars[Math.floor(Math.random()*chars.length)], a:0}));
+    cells = Array.from({length:cols*rows}, () => ({ch:chars[Math.floor(Math.random()*chars.length)], a:0, decay:0.9}));
   }
   window.addEventListener('resize', size);
   size();
@@ -177,8 +177,8 @@ document.getElementById('year').textContent = new Date().getFullYear();
       ctx.font = fontSize + 'px monospace';
       for(let i=0;i<cells.length;i++){
         const cell = cells[i];
-        if(Math.random() < 0.003){ cell.a = 1; cell.ch = chars[Math.floor(Math.random()*chars.length)]; }
-        else cell.a *= 0.94;
+        if(Math.random() < 0.0016){ cell.a = 1; cell.ch = chars[Math.floor(Math.random()*chars.length)]; cell.decay = 0.86 + Math.random()*0.08; }
+        else cell.a *= cell.decay;
         if(cell.a > 0.02){
           const x = (i % cols) * fontSize;
           const y = Math.floor(i / cols) * fontSize + fontSize;
