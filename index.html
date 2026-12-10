@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jaswin Portfolio</title>
-<meta name="description" content="Jaswin R (j4zzer) — AI Security & Digital Forensics. AI-RTA certified, Team N0VA, Gray Swan Arena, AI Security Intern at CyberWarFare Labs.">
+<meta name="description" content="Jaswin R (j4zzer) — AI Security & Digital Forensics. AI Security Intern at CyberWarFare Labs, CTF player for Team N0VA, AI red teamer on Gray Swan. Winner of India's First AICTF.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
@@ -26,7 +26,7 @@ nav .links a+a::before{content:"|";margin:0 7px}
 @media(min-width:861px){#rain{opacity:.4}}
 .scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#ffffff07 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
 .vign{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 35%,#000 92%)}
-.hero-copy{position:relative;z-index:2;max-width:860px;padding:0 6vw}
+.hero-copy{position:relative;z-index:2;width:100%;max-width:1180px;margin:0 auto;padding:0 6vw}
 .hero-copy:before{content:'';position:absolute;left:-5vw;top:-40px;right:-10vw;bottom:-40px;z-index:-1;background:radial-gradient(ellipse at 15% 45%,#000000e6 0%,#000000b3 45%,transparent 78%)}
 .tag{font:12px 'IBM Plex Mono',monospace;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
 .tag .sq{width:7px;height:7px;background:var(--hi);box-shadow:0 0 10px var(--hi)}
@@ -40,6 +40,8 @@ h1{font:700 clamp(40px,7vw,96px)/.95 'IBM Plex Mono',monospace;letter-spacing:-.
 .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);padding:8px 14px;border-radius:999px;font:12px 'IBM Plex Mono',monospace;color:#d8d8d8;background:#0000004d}
 .badge:hover{border-color:var(--hi)}
 .badge .dot{width:6px;height:6px;border-radius:50%;background:var(--hi)}
+.resume{display:inline-flex;align-items:center;margin-top:16px;padding:10px 22px;border-radius:999px;border:1px solid var(--hi);background:var(--hi);color:var(--bg);font:600 12px 'IBM Plex Mono',monospace;letter-spacing:1px;transition:background .2s,color .2s,box-shadow .2s}
+.resume:hover,.resume:focus-visible{background:transparent;color:var(--hi);box-shadow:0 0 18px #ffffff40}
 
 /* ---- sections ---- */
 .section{padding:70px 0;border-bottom:1px solid var(--line)}
@@ -67,7 +69,7 @@ h2{font-size:30px;letter-spacing:-.5px;margin:0 0 30px;font-weight:600}
 .footer{padding:30px 0 50px;display:flex;justify-content:space-between;color:var(--muted);font:12px 'IBM Plex Mono',monospace}
 
 @media(max-width:860px){.grid4{grid-template-columns:1fr 1fr}.contacts{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr;gap:18px}}
-@media(max-width:560px){.wrap{padding:0 22px}.grid4{grid-template-columns:1fr}.contacts{grid-template-columns:1fr}nav{height:auto;gap:8px}nav.wrap{padding-top:14px;padding-bottom:14px}nav .links{margin-left:auto;justify-content:flex-end;font-size:11.5px;gap:0}nav .links a+a::before{content:"|";margin:0 1px}}
+@media(max-width:560px){.wrap{padding:0 22px}.hero-copy{padding:0 22px}.grid4{grid-template-columns:1fr}.contacts{grid-template-columns:1fr}nav{height:auto;gap:8px}nav.wrap{padding-top:14px;padding-bottom:14px}nav .links{margin-left:auto;justify-content:flex-end;font-size:11.5px;gap:0}nav .links a+a::before{content:"|";margin:0 1px}}
 @media(max-width:389px){nav{gap:2px}nav.wrap{padding-left:10px;padding-right:10px}nav .links{gap:0}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important}}
 </style>
@@ -86,10 +88,11 @@ h2{font-size:30px;letter-spacing:-.5px;margin:0 0 30px;font-weight:600}
     <div class="tag"><span class="sq"></span>AI SECURITY &middot; LLM and Agent Red Teaming &middot; DIGITAL FORENSICS</div>
     <h1>j4zzer<span class="cursor">_</span></h1>
     <div class="realname"><b>Jaswin</b></div>
-    <p class="lede">AI Security Intern at CyberWarFare Labs, working in the AI security domain. CTF player in Team N0VA, AI red teamer in Gray Swan community. Won India's First AICTF: Winner - Team N0VA.</p>
+    <p class="lede">AI Security Intern at CyberWarFare Labs, working in the AI security domain. CTF player in Team N0VA, AI red teamer in Gray Swan community. Winner of India's First AICTF.</p>
     <div class="badges">
       <a class="badge" href="#highlights"><span class="dot"></span>Team N0VA</a>
     </div>
+    <a class="resume" href="Jaswin_Resume.pdf" target="_blank" rel="noopener">Resume</a>
   </div>
 </section>
 
