@@ -15,9 +15,10 @@ header{position:sticky;top:0;z-index:5;background:#000c;backdrop-filter:blur(14p
 nav{height:66px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .logo{font:600 18px 'IBM Plex Mono',monospace;letter-spacing:-.5px;flex-shrink:0}
 .logo:before{content:'^_^';color:var(--muted);margin-right:6px}
-nav .links{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap;justify-content:flex-end;color:var(--muted);font:13px 'IBM Plex Mono',monospace}
+nav .links{margin-left:auto;display:flex;gap:0;flex-wrap:wrap;justify-content:flex-end;color:var(--muted);font:13px 'IBM Plex Mono',monospace}
 nav a{transition:color .2s,text-shadow .2s}
 nav a:hover,nav a:focus,nav a:active{color:var(--hi);text-shadow:0 0 10px #ffffffa0}
+nav .links a+a::before{content:"|";margin:0 7px}
 
 /* ---- hero ---- */
 .hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;border-bottom:1px solid var(--line)}
